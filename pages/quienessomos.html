@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conocé Onlycarsusados, la plataforma que transforma la compra y venta de autos usados.">
+    <title>Quiénes Somos - Onlycarsusados</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Sticky -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="../index.html" class="logo">
+                    <span class="logo-text">ONLY<span class="logo-accent">CARS</span><span class="logo-light">USADOS</span></span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            
+            <nav class="nav-center" id="navCenter">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-link active">Inicio</a></li>
+                    <li><a href="comprar.html" class="nav-link">Comprar</a></li>
+                    <li><a href="vender.html" class="nav-link">Vender</a></li>
+                    <li class="nav-item-dropdown">
+                        <button class="nav-link-dropdown">
+                            Ayuda
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="nav-dropdown-menu">
+                            <a href="contacto.html" class="nav-dropdown-item">
+                                <i class="fas fa-envelope"></i> Contacto
+                            </a>
+                            <a href="quienessomos.html" class="nav-dropdown-item">
+                                <i class="fas fa-users"></i> Quiénes somos
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header-right">
+                <div class="user-menu">
+                    <button class="user-btn" id="userBtn" aria-label="Usuario">
+                        <i class="fas fa-user-circle"></i>
+                    </button>
+                    <div class="user-dropdown" id="userDropdown">
+                        <a href="#" class="dropdown-item"><i class="fas fa-exchange-alt"></i> Cambiar cuenta</a>
+                        <a href="#" class="dropdown-item"><i class="fas fa-cog"></i> Administrar cuenta</a>
+                        <a href="#" class="dropdown-item"><i class="fas fa-sign-out-alt"></i> Cerrar sesión</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overlay para menú mobile -->
+    <div class="overlay" id="overlay"></div>
+
+    <main>
+        <!-- Quiénes Somos -->
+        <section class="quienes-somos" id="quienes-somos" style="padding-top: 120px;">
+            <div class="container">
+                <div class="quienes-content">
+                    <div class="quienes-texto">
+                        <h2 class="section-title">Quiénes somos</h2>
+                        <p class="quienes-descripcion">
+                            <strong>Onlycarsusados</strong> nació con una misión clara: transformar la forma en que 
+                            compramos y vendemos autos usados en Argentina. Somos una plataforma de intermediación 
+                            que conecta a compradores y vendedores de manera segura, transparente y eficiente.
+                        </p>
+                        <p class="quienes-descripcion">
+                            Creemos que comprar un auto usado no debería ser una experiencia estresante. 
+                            Por eso, ofrecemos una plataforma moderna con herramientas que facilitan la búsqueda, 
+                            comparación y contacto directo con los vendedores.
+                        </p>
+                        <div class="quienes-valores">
+                            <div class="valor-item">
+                                <div class="valor-icono">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="valor-texto">
+                                    <h4>Confianza</h4>
+                                    <p>Verificamos cada publicación para garantizar transparencia.</p>
+                                </div>
+                            </div>
+                            <div class="valor-item">
+                                <div class="valor-icono">
+                                    <i class="fas fa-bolt"></i>
+                                </div>
+                                <div class="valor-texto">
+                                    <h4>Agilidad</h4>
+                                    <p>Procesos simples y rápidos para comprar o vender.</p>
+                                </div>
+                            </div>
+                            <div class="valor-item">
+                                <div class="valor-icono">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <div class="valor-texto">
+                                    <h4>Pasión</h4>
+                                    <p>Amamos los autos tanto como vos.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="quienes-imagen">
+                        <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=800&q=80" alt="Equipo Onlycarsusados" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">ONLY<span class="logo-accent">CARS</span><span class="logo-light">USADOS</span></span>
+                    <p>La nueva forma de comprar autos usados</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navegación</h4>
+                        <ul>
+                            <li><a href="comprar.html">Comprar</a></li>
+                            <li><a href="vender.html">Vender</a></li>
+                            <li><a href="quienessomos.html">Quiénes somos</a></li>
+                            <li><a href="contacto.html">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Términos y condiciones</a></li>
+                            <li><a href="#">Política de privacidad</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Seguinos</h4>
+                        <div class="footer-social">
+                            <a href="https://www.instagram.com/onlycarsusados/" target="_blank" rel="noopener" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" aria-label="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Onlycarsusados. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comprá autos usados en Onlycarsusados. Filtros avanzados, las mejores oportunidades.">
+    <title>Comprar Autos Usados - Onlycarsusados</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Sticky -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="../index.html" class="logo">
+                    <span class="logo-text">ONLY<span class="logo-accent">CARS</span><span class="logo-light">USADOS</span></span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            
+            <nav class="nav-center" id="navCenter">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-link active">Inicio</a></li>
+                    <li><a href="comprar.html" class="nav-link">Comprar</a></li>
+                    <li><a href="vender.html" class="nav-link">Vender</a></li>
+                    <li class="nav-item-dropdown">
+                        <button class="nav-link-dropdown">
+                            Ayuda
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="nav-dropdown-menu">
+                            <a href="contacto.html" class="nav-dropdown-item">
+                                <i class="fas fa-envelope"></i> Contacto
+                            </a>
+                            <a href="quienessomos.html" class="nav-dropdown-item">
+                                <i class="fas fa-users"></i> Quiénes somos
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header-right">
+                <div class="user-menu">
+                    <button class="user-btn" id="userBtn" aria-label="Usuario">
+                        <i class="fas fa-user-circle"></i>
+                    </button>
+                    <div class="user-dropdown" id="userDropdown">
+                        <a href="#" class="dropdown-item"><i class="fas fa-exchange-alt"></i> Cambiar cuenta</a>
+                        <a href="#" class="dropdown-item"><i class="fas fa-cog"></i> Administrar cuenta</a>
+                        <a href="#" class="dropdown-item"><i class="fas fa-sign-out-alt"></i> Cerrar sesión</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overlay para menú mobile -->
+    <div class="overlay" id="overlay"></div>
+
+    <main>
+        <!-- Listado de Autos con Filtros -->
+        <section class="listado" id="listado" style="padding-top: 120px;">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Todos los vehículos</h2>
+                    <p class="section-subtitle">Encontrá el auto perfecto para vos</p>
+                </div>
+                
+                <div class="listado-layout">
+                    <!-- Sidebar de Filtros -->
+                    <aside class="filtros-sidebar" id="filtrosSidebar">
+                        <div class="filtros-header">
+                            <h3><i class="fas fa-sliders-h"></i> Filtros</h3>
+                            <button class="filtros-toggle" id="filtrosToggle">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="filtro-grupo">
+                            <label class="filtro-label">Rango de precio (USD)</label>
+                            <div class="rango-inputs">
+                                <input type="number" placeholder="Mín" id="precioMin" class="rango-input">
+                                <span class="rango-separator">-</span>
+                                <input type="number" placeholder="Máx" id="precioMax" class="rango-input">
+                            </div>
+                        </div>
+                        
+                        <div class="filtro-grupo">
+                            <label class="filtro-label">Marca</label>
+                            <select class="filtro-select" id="filtroMarca">
+                                <option value="">Todas las marcas</option>
+                                <option value="toyota">Toyota</option>
+                                <option value="volkswagen">Volkswagen</option>
+                                <option value="ford">Ford</option>
+                                <option value="chevrolet">Chevrolet</option>
+                                <option value="honda">Honda</option>
+                                <option value="bmw">BMW</option>
+                                <option value="mercedes">Mercedes Benz</option>
+                                <option value="audi">Audi</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filtro-grupo">
+                            <label class="filtro-label">Modelo</label>
+                            <select class="filtro-select" id="filtroModelo">
+                                <option value="">Todos los modelos</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filtro-grupo">
+                            <label class="filtro-label">Año</label>
+                            <div class="rango-inputs">
+                                <input type="number" placeholder="Desde" id="anioMin" class="rango-input">
+                                <span class="rango-separator">-</span>
+                                <input type="number" placeholder="Hasta" id="anioMax" class="rango-input">
+                            </div>
+                        </div>
+                        
+                        <div class="filtro-grupo">
+                            <label class="filtro-label">Kilometraje máximo</label>
+                            <select class="filtro-select" id="filtroKm">
+                                <option value="">Sin límite</option>
+                                <option value="10000">Hasta 10.000 km</option>
+                                <option value="30000">Hasta 30.000 km</option>
+                                <option value="50000">Hasta 50.000 km</option>
+                                <option value="100000">Hasta 100.000 km</option>
+                                <option value="150000">Hasta 150.000 km</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filtro-grupo">
+                            <label class="filtro-label">Ubicación</label>
+                            <select class="filtro-select" id="filtroUbicacion">
+                                <option value="">Todas las zonas</option>
+                                <option value="caba">CABA</option>
+                                <option value="gba-norte">GBA Norte</option>
+                                <option value="gba-sur">GBA Sur</option>
+                                <option value="gba-oeste">GBA Oeste</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filtro-grupo">
+                            <label class="filtro-label">Estado</label>
+                            <select class="filtro-select" id="filtroEstado">
+                                <option value="">Todos</option>
+                                <option value="stock">Stock</option>
+                                <option value="modificado">Modificado</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filtro-grupo">
+                            <label class="filtro-label">Combustible</label>
+                            <select class="filtro-select" id="filtroCombustible">
+                                <option value="">Todos</option>
+                                <option value="nafta">Nafta</option>
+                                <option value="diesel">Diésel</option>
+                                <option value="hibrido">Híbrido</option>
+                                <option value="electrico">Eléctrico</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filtro-grupo">
+                            <label class="filtro-label">Transmisión</label>
+                            <select class="filtro-select" id="filtroTransmision">
+                                <option value="">Todas</option>
+                                <option value="manual">Manual</option>
+                                <option value="automatica">Automática</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filtro-grupo">
+                            <label class="filtro-label">Antigüedad de publicación</label>
+                            <select class="filtro-select" id="filtroAntiguedad">
+                                <option value="">Cualquier fecha</option>
+                                <option value="7">Última semana</option>
+                                <option value="15">Últimos 15 días</option>
+                                <option value="30">Último mes</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filtro-acciones">
+                            <button class="btn-aplicar-filtros" id="aplicarFiltros">Aplicar filtros</button>
+                            <button class="btn-limpiar-filtros" id="limpiarFiltros">Limpiar</button>
+                        </div>
+                    </aside>
+                    
+                    <!-- Overlay para filtros en mobile -->
+                    <div class="filtros-overlay" id="filtrosOverlay"></div>
+                    
+                    <!-- Grid de autos -->
+                    <div class="autos-grid-container">
+                        <div class="autos-grid-header">
+                            <button class="btn-mostrar-filtros" id="btnMostrarFiltros">
+                                <i class="fas fa-sliders-h"></i> Filtros
+                            </button>
+                            <div class="resultados-info">
+                                <span id="resultadosCount">12 vehículos encontrados</span>
+                            </div>
+                            <div class="ordenar-container">
+                                <select class="ordenar-select" id="ordenarSelect">
+                                    <option value="recientes">Más recientes</option>
+                                    <option value="precio-asc">Menor precio</option>
+                                    <option value="precio-desc">Mayor precio</option>
+                                    <option value="km-asc">Menor kilometraje</option>
+                                    <option value="anio-desc">Más nuevos</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="autos-grid" id="autosGrid">
+                            <!-- Los autos se generan dinámicamente con JavaScript -->
+                        </div>
+                        
+                        <div class="paginacion" id="paginacion">
+                            <button class="pagina-btn active">1</button>
+                            <button class="pagina-btn">2</button>
+                            <button class="pagina-btn">3</button>
+                            <button class="pagina-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">ONLY<span class="logo-accent">CARS</span><span class="logo-light">USADOS</span></span>
+                    <p>La nueva forma de comprar autos usados</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navegación</h4>
+                        <ul>
+                            <li><a href="comprar.html">Comprar</a></li>
+                            <li><a href="vender.html">Vender</a></li>
+                            <li><a href="quienessomos.html">Quiénes somos</a></li>
+                            <li><a href="contacto.html">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Términos y condiciones</a></li>
+                            <li><a href="#">Política de privacidad</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Seguinos</h4>
+                        <div class="footer-social">
+                            <a href="https://www.instagram.com/onlycarsusados/" target="_blank" rel="noopener" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" aria-label="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Onlycarsusados. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Lightbox -->
+    <div class="lightbox-overlay" id="lightboxOverlay">
+        <button class="lightbox-nav-externo prev" id="lightboxNavPrev" aria-label="Publicación anterior">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-nav-externo next" id="lightboxNavNext" aria-label="Publicación siguiente">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        
+        <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">
+            <i class="fas fa-times"></i>
+        </button>
+        
+        <div class="lightbox-container" id="lightboxContainer">
+            <div class="lightbox-galeria" id="lightboxGaleria">
+                <button class="lightbox-flecha prev" id="lightboxPrev" aria-label="Foto anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="lightbox-flecha next" id="lightboxNext" aria-label="Foto siguiente">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="lightbox-dots" id="lightboxDots"></div>
+                <span class="lightbox-contador" id="lightboxContador">1/1</span>
+            </div>
+            
+            <div class="lightbox-info" id="lightboxInfo"></div>
+        </div>
+    </div>
+    <script src="../js/script.js"></script>
+</body>
+</html>

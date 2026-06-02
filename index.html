@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Onlycarsusados - La nueva forma de comprar autos usados. Encontrá tu próximo auto de forma segura y confiable.">
+    <title>Onlycarsusados - Compra y Venta de Autos Usados</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Sticky -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">ONLY<span class="logo-accent">CARS</span><span class="logo-light">USADOS</span></span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            
+            <nav class="nav-center" id="navCenter">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Inicio</a></li>
+                    <li><a href="pages/comprar.html" class="nav-link">Comprar</a></li>
+                    <li><a href="pages/vender.html" class="nav-link">Vender</a></li>
+                    <li class="nav-item-dropdown">
+                        <button class="nav-link-dropdown">
+                            Ayuda
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="nav-dropdown-menu">
+                            <a href="pages/contacto.html" class="nav-dropdown-item">
+                                <i class="fas fa-envelope"></i> Contacto
+                            </a>
+                            <a href="pages/quienessomos.html" class="nav-dropdown-item">
+                                <i class="fas fa-users"></i> Quiénes somos
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header-right">
+                <div class="user-menu">
+                    <button class="user-btn" id="userBtn" aria-label="Usuario">
+                        <i class="fas fa-user-circle"></i>
+                    </button>
+                    <div class="user-dropdown" id="userDropdown">
+                        <a href="#" class="dropdown-item"><i class="fas fa-exchange-alt"></i> Cambiar cuenta</a>
+                        <a href="#" class="dropdown-item"><i class="fas fa-cog"></i> Administrar cuenta</a>
+                        <a href="#" class="dropdown-item"><i class="fas fa-sign-out-alt"></i> Cerrar sesión</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overlay para menú mobile -->
+    <div class="overlay" id="overlay"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-background">
+                <div class="hero-slide active" style="background-image: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 100%), url('https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=1920&q=80')"></div>
+                <div class="hero-slide" style="background-image: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 100%), url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1920&q=80')"></div>
+                <div class="hero-slide" style="background-image: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 100%), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1920&q=80')"></div>
+                <div class="hero-gradient-bottom"></div>
+            </div>
+            
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <h1 class="hero-title">
+                        ONLY<span class="hero-accent">CARS</span><span class="hero-light">USADOS</span>
+                    </h1>
+                    <p class="hero-subtitle">La nueva forma de comprar autos usados</p>
+                </div>
+                
+                <div class="hero-search">
+                    <div class="search-container">
+                        <i class="fas fa-search search-icon"></i>
+                        <input type="text" class="search-input" placeholder="Buscar por marca, modelo o palabra clave...">
+                        <button class="search-btn" id="searchBtnHome">Buscar</button>
+                    </div>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">+500</span>
+                        <span class="stat-label">Autos publicados</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">+200</span>
+                        <span class="stat-label">Ventas concretadas</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Clientes satisfechos</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <span>Deslizá para ver más</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Destacados Section -->
+        <section class="destacados" id="destacados">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Destacados de la semana</h2>
+                    <p class="section-subtitle">Nuevos ingresos · Mejores oportunidades · Más buscados</p>
+                </div>
+                
+                <div class="carousel-container">
+                    <button class="carousel-btn prev" id="carouselPrev" aria-label="Anterior">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    
+                    <div class="carousel-track" id="carouselTrack">
+                        <!-- Tarjeta 1 -->
+                        <div class="carousel-card">
+                            <div class="card-badge">Nuevo ingreso</div>
+                            <div class="card-image">
+                                <a href="pages/comprar.html"><img src="galeria/Toyota Corolla XEI 2022.jpg" alt="Toyota Corolla 2022" loading="lazy"></a>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Toyota Corolla XEI</h3>
+                                <p class="card-price">USD 22.500</p>
+                                <div class="card-details">
+                                    <span><i class="fas fa-calendar"></i> 2022</span>
+                                    <span><i class="fas fa-tachometer-alt"></i> 35.000 km</span>
+                                </div>
+                                <p class="card-location"><i class="fas fa-map-marker-alt"></i> Palermo, CABA</p>
+                                <a href="pages/comprar.html" class="card-link">Ver detalle <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        
+                        <!-- Tarjeta 2 -->
+                        <div class="carousel-card">
+                            <div class="card-badge opportunity">Mejor oportunidad</div>
+                            <div class="card-image">
+                                <a href="pages/comprar.html"><img src="galeria/Volkswagen Golf GTI 2021.webp" alt="Volkswagen Golf 2021" loading="lazy"></a>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Volkswagen Golf GTI</h3>
+                                <p class="card-price">USD 28.900</p>
+                                <div class="card-details">
+                                    <span><i class="fas fa-calendar"></i> 2021</span>
+                                    <span><i class="fas fa-tachometer-alt"></i> 48.000 km</span>
+                                </div>
+                                <p class="card-location"><i class="fas fa-map-marker-alt"></i> Belgrano, CABA</p>
+                                <a href="pages/comprar.html" class="card-link">Ver detalle <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        
+                        <!-- Tarjeta 3 -->
+                        <div class="carousel-card">
+                            <div class="card-badge popular">Más buscado</div>
+                            <div class="card-image">
+                                <a href="pages/comprar.html"><img src="galeria/Ford Ranger XLT 2023.jpg" alt="Ford Ranger 2023" loading="lazy"></a>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Ford Ranger XLT</h3>
+                                <p class="card-price">USD 35.000</p>
+                                <div class="card-details">
+                                    <span><i class="fas fa-calendar"></i> 2023</span>
+                                    <span><i class="fas fa-tachometer-alt"></i> 15.000 km</span>
+                                </div>
+                                <p class="card-location"><i class="fas fa-map-marker-alt"></i> San Isidro, GBA</p>
+                                <a href="pages/comprar.html" class="card-link">Ver detalle <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="carousel-btn next" id="carouselNext" aria-label="Siguiente">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    
+                    <div class="carousel-dots" id="carouselDots"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">ONLY<span class="logo-accent">CARS</span><span class="logo-light">USADOS</span></span>
+                    <p>La nueva forma de comprar autos usados</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navegación</h4>
+                        <ul>
+                            <li><a href="pages/comprar.html">Comprar</a></li>
+                            <li><a href="pages/vender.html">Vender</a></li>
+                            <li><a href="pages/quienessomos.html">Quiénes somos</a></li>
+                            <li><a href="pages/contacto.html">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Términos y condiciones</a></li>
+                            <li><a href="#">Política de privacidad</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Seguinos</h4>
+                        <div class="footer-social">
+                            <a href="https://www.instagram.com/onlycarsusados/" target="_blank" rel="noopener" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" aria-label="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Onlycarsusados. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

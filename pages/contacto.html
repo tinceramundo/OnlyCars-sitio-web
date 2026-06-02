@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactanos en Onlycarsusados. Te ayudamos a encontrar el mejor auto según lo que buscás.">
+    <title>Contacto - Onlycarsusados</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Sticky -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="../index.html" class="logo">
+                    <span class="logo-text">ONLY<span class="logo-accent">CARS</span><span class="logo-light">USADOS</span></span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            
+            <nav class="nav-center" id="navCenter">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-link active">Inicio</a></li>
+                    <li><a href="comprar.html" class="nav-link">Comprar</a></li>
+                    <li><a href="vender.html" class="nav-link">Vender</a></li>
+                    <li class="nav-item-dropdown">
+                        <button class="nav-link-dropdown">
+                            Ayuda
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="nav-dropdown-menu">
+                            <a href="contacto.html" class="nav-dropdown-item">
+                                <i class="fas fa-envelope"></i> Contacto
+                            </a>
+                            <a href="quienessomos.html" class="nav-dropdown-item">
+                                <i class="fas fa-users"></i> Quiénes somos
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header-right">
+                <div class="user-menu">
+                    <button class="user-btn" id="userBtn" aria-label="Usuario">
+                        <i class="fas fa-user-circle"></i>
+                    </button>
+                    <div class="user-dropdown" id="userDropdown">
+                        <a href="#" class="dropdown-item"><i class="fas fa-exchange-alt"></i> Cambiar cuenta</a>
+                        <a href="#" class="dropdown-item"><i class="fas fa-cog"></i> Administrar cuenta</a>
+                        <a href="#" class="dropdown-item"><i class="fas fa-sign-out-alt"></i> Cerrar sesión</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overlay para menú mobile -->
+    <div class="overlay" id="overlay"></div>
+
+    <main>
+        <!-- Contacto Final -->
+        <section class="contacto" id="contacto" style="padding-top: 120px;">
+            <div class="container">
+                <div class="contacto-content">
+                    <div class="contacto-info">
+                        <h2 class="section-title">¿No encontraste lo que buscabas?</h2>
+                        <p class="contacto-mensaje">
+                            <strong>Te ayudamos a encontrar el mejor auto según lo que buscás.</strong>
+                            Completá el formulario y nuestro equipo te asesorará de forma personalizada.
+                        </p>
+                        <div class="contacto-datos">
+                            <div class="contacto-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>info@onlycarsusados.com</span>
+                            </div>
+                            <div class="contacto-item">
+                                <i class="fas fa-phone"></i>
+                                <span>+54 11 5555-0123</span>
+                            </div>
+                            <div class="contacto-item">
+                                <i class="fab fa-instagram"></i>
+                                <span>@onlycarsusados</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contacto-formulario">
+                        <h3>Solicitá asesoramiento</h3>
+                        <form id="formContacto">
+                            <div class="form-group">
+                                <label for="contactoNombre">Nombre completo *</label>
+                                <input type="text" id="contactoNombre" required placeholder="Tu nombre">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactoEmail">Email *</label>
+                                    <input type="email" id="contactoEmail" required placeholder="tu@email.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactoTelefono">Teléfono</label>
+                                    <input type="tel" id="contactoTelefono" placeholder="+54 11 XXXX-XXXX">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactoPresupuesto">Presupuesto aproximado (USD)</label>
+                                <select id="contactoPresupuesto">
+                                    <option value="">Seleccionar rango</option>
+                                    <option value="5000-10000">USD 5.000 - 10.000</option>
+                                    <option value="10000-20000">USD 10.000 - 20.000</option>
+                                    <option value="20000-30000">USD 20.000 - 30.000</option>
+                                    <option value="30000-50000">USD 30.000 - 50.000</option>
+                                    <option value="50000+">Más de USD 50.000</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactoPreferencias">Preferencias (marca, modelo, etc.)</label>
+                                <textarea id="contactoPreferencias" rows="3" placeholder="Contanos qué tipo de auto estás buscando..."></textarea>
+                            </div>
+                            <button type="submit" class="btn-contacto">Enviar consulta <i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">ONLY<span class="logo-accent">CARS</span><span class="logo-light">USADOS</span></span>
+                    <p>La nueva forma de comprar autos usados</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navegación</h4>
+                        <ul>
+                            <li><a href="comprar.html">Comprar</a></li>
+                            <li><a href="vender.html">Vender</a></li>
+                            <li><a href="quienessomos.html">Quiénes somos</a></li>
+                            <li><a href="contacto.html">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Términos y condiciones</a></li>
+                            <li><a href="#">Política de privacidad</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Seguinos</h4>
+                        <div class="footer-social">
+                            <a href="https://www.instagram.com/onlycarsusados/" target="_blank" rel="noopener" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" aria-label="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Onlycarsusados. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
